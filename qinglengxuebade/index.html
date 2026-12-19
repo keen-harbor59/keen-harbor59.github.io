@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清冷学霸的xy治疗系统柚子_校园设定_角色与世界观</title>
+<meta name="description" content="清冷学霸的xy治疗系统柚子：完整校园恋爱设定，含人物档案、剧情节点、世界观规则与读者互动，带你读懂清冷学霸与xy治疗系统的故事内核。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-2:#4c8bb8;
+  --accent:#e0764b;
+  --accent-2:#f2a65a;
+  --ink:#1d2733;
+  --ink-2:#41505f;
+  --mist:#eef3f7;
+  --paper:#f8fafc;
+  --line:#d7e1ea;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,60,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(248,250,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(47,93,138,.35);
+}
+.menu-btn{
+  margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;color:var(--ink-2);font-size:.85rem;display:none;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.4rem .7rem;border-radius:999px;font-size:.9rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav a:hover{background:var(--mist);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(76,139,184,.35),transparent 60%),
+    radial-gradient(700px 400px at 0% 110%,rgba(224,118,75,.20),transparent 65%),
+    linear-gradient(160deg,#16304a,#284f74 55%,#33608a);
+  color:#eaf2f9;padding:3.4rem 0 3.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  padding:.3rem .8rem;border-radius:999px;border:1px solid rgba(234,242,249,.35);
+  color:#cfe2f2;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.25;margin:0 0 1rem;font-weight:800;
+  letter-spacing:.5px;
+}
+.hero h1 em{color:var(--accent-2);font-style:normal}
+.hero p{color:#cddded;font-size:1.02rem;max-width:52ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-size:.94rem;font-weight:700;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(224,118,75,.35)}
+.btn-primary:hover{background:#d16a40}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf2f9;border-color:rgba(234,242,249,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(4,18,32,.45);
+  border:1px solid rgba(255,255,255,.18);transform:rotate(-1.4deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.8rem;color:#a9c3d9}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head .kicker{
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);
+  font-weight:700;margin-bottom:.4rem;display:block;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.1rem 0 .7rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:var(--mist)}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(31,60,90,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .tag{
+  display:inline-block;font-size:.72rem;padding:.14rem .6rem;border-radius:999px;
+  background:var(--mist);color:var(--brand);font-weight:700;margin-bottom:.5rem;
+}
+.chip-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.chip{
+  padding:.4rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* character cards */
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:16/10;object-fit:cover}
+.person-body{padding:1.1rem 1.2rem 1.3rem}
+.person-body h3{margin:0 0 .3rem;font-size:1.05rem}
+.person-body .role{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.05em;display:block;margin-bottom:.5rem}
+.person-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.person .meta{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap;font-size:.74rem}
+.person .meta span{background:var(--mist);color:var(--brand);padding:.15rem .55rem;border-radius:6px}
+
+/* timeline */
+.timeline{position:relative;padding-left:2rem;margin:0}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),transparent)}
+.tl-item{position:relative;padding:0 0 1.6rem .6rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.72rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item h3{margin:0 0 .25rem;font-size:1rem}
+.tl-item .when{font-size:.78rem;color:var(--accent);font-weight:700}
+.tl-item p{margin:.35rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* search / filter */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.72rem .9rem .72rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box svg{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:var(--ink-2);fill:none}
+.hint{font-size:.82rem;color:var(--ink-2)}
+.no-result{padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg);color:var(--accent)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1.1rem}
+.faq-a p{margin:.2rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* actions */
+.act-bar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1.2rem}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.5rem 1rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);font-size:.88rem;color:var(--ink-2);
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fdeee7;border-color:var(--accent-2);color:#b4552c}
+.act.saved{background:#e8f1f9;border-color:var(--brand-2);color:var(--brand)}
+.act b{font-weight:700}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* top button */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* footer */
+.site-footer{background:#16304a;color:#b9cddf;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer a{color:#b9cddf}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.35rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#94aec5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* quote */
+.quote{
+  border-left:4px solid var(--accent);background:#fff;border-radius:0 14px 14px 0;
+  padding:1.1rem 1.4rem;box-shadow:0 2px 10px rgba(31,60,90,.05);margin:1.2rem 0 0;
+}
+.quote p{margin:0;color:var(--ink-2);font-size:.95rem;font-style:italic}
+.quote cite{display:block;margin-top:.5rem;font-size:.82rem;color:var(--brand);font-style:normal}
+
+.prose p{color:var(--ink-2);margin:0 0 1rem}
+.prose h3{margin:1.6rem 0 .6rem;font-size:1.1rem}
+
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{transform:none;max-width:560px}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex}
+  .nav{
+    width:100%;flex-direction:column;gap:.1rem;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;margin-left:0;
+  }
+  .nav.open{max-height:340px;padding-top:.4rem}
+  .nav a{border-radius:10px;padding:.55rem .8rem}
+  .g-3,.g-2,.g-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.6rem 0}
+  .hero{padding:2.4rem 0 2.8rem}
+  .hero-stats{gap:1.1rem}
+  .timeline{padding-left:1.4rem}
+  .tl-item::before{left:-1.18rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">柚</span>清冷学霸的xy治疗系统柚子
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="active">设定概览</a>
+      <a href="#cast">角色档案</a>
+      <a href="#rules">系统规则</a>
+      <a href="#plot">剧情节点</a>
+      <a href="#archive">词条库</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园轻奇幻 · 恋爱设定集</span>
+        <h1>清冷学霸的<em>xy治疗系统</em>柚子</h1>
+        <p>当常年稳居年级第一的清冷学霸，被一个名为“xy治疗系统”的奇怪界面悄悄绑定，一颗名叫柚子的青色果实成了两人之间唯一的通讯频道。这里有完整的世界观、人物档案与剧情走向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cast">查看角色档案</a>
+          <a class="btn btn-ghost" href="#rules">了解系统规则</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>7</b><span>核心人物</span></div>
+          <div><b>12</b><span>剧情节点</span></div>
+          <div><b>8</b><span>系统条款</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=70" alt="校园教学楼走廊，清冷学霸的xy治疗系统柚子故事发生的场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Setting Overview</span>
+        <h2>清冷学霸的xy治疗系统柚子，讲的是一个怎样的故事</h2>
+        <p>它既不是纯校园日常，也不是硬核科幻。清冷学霸的性格底色是“极度自律”，而xy治疗系统的存在恰好把这份自律推向了荒谬——量化、打卡、统计，连心跳都要上传。</p>
+      </div>
+
+      <div class="prose">
+        <p>故事发生在一所升学率极高、作息精确到分钟的重点中学。主角沈砚是公认的清冷学霸，常年年级第一，说话简短，表情管理严格，被同学们私下称为“图书馆的自动门”。而这一切在他高二下学期被打断：某个清晨，他的视野左上角浮出一枚半透明的青绿色界面，界面上只有一行小字——xy治疗系统已绑定，请输入昵称以领取柚子。</p>
+        <p>“柚子”是系统给出的唯一实物载体。它是一颗青皮、略带苦香的果实，握在手里微凉，只有当两个绑定者距离小于五十米时，柚子表面才会浮出对方的心率与一句尚未说出口的话。清冷学霸的xy治疗系统柚子，由此变成一场持续整个高三的、关于“承认自己在乎”的实验。</p>
+        <p>为什么这套设定能成立？因为它把少年人难以启齿的情绪，拆成了可查看、可计量、可回退的条目。系统不催人恋爱，它只负责把“心动临界值”显示出来，剩下的全部交给当事人。当系统第三次提示“宿主情绪波动超阈值”时，清冷学霸第一次没有点“忽略”，这就是故事真正的转折。</p>
+      </div>
+
+      <div class="quote">
+        <p>“你可以继续装作不在意，但柚子会记下每一次你走过去时心跳多出来的那七下。”</p>
+        <cite>—— xy治疗系统开场提示音</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="cast" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Character Files</span>
+        <h2>角色档案：谁在推动清冷学霸的xy治疗系统柚子</h2>
+        <p>每个人都有自己的情绪坐标。清冷学霸的冷静是表层，柚子的记录才是真相。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=70" alt="清冷学霸沈砚，校园图书馆内专注学习的人物形象" loading="lazy">
+          <div class="person-body">
+            <h3>沈砚</h3>
+            <span class="role">高频词条：清冷学霸</span>
+            <p>年级第一，习惯独来独往。被系统绑定后最大的困扰不是情绪外泄，而是心率表格每天都要保存截图。</p>
+            <div class="meta"><span>图书馆常驻</span><span>话少</span><span>心率偏高</span></div>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=70" alt="柚子持有者林柚，手持青柚果实的少女形象" loading="lazy">
+          <div class="person-body">
+            <h3>林柚</h3>
+            <span class="role">高频词条：柚子</span>
+            <p>转学生，随身带着一只装着青柚的布袋。她最先读懂系统界面，也是唯一敢直接问“你是不是心跳又超了”的人。</p>
+            <div class="meta"><span>转学第一天</span><span>直球</span><span>柚子解密者</span></div>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="校园广播站站长的朋友角色，性格开朗的高中生" loading="lazy">
+          <div class="person-body">
+            <h3>许昭宁</h3>
+            <span class="role">高频词条：系统观察者</span>
+            <p>沈砚的同班同学兼广播站站长。她没被系统绑定，却是最早察觉异常的人，负责把整个故事推向公共视野。</p>
+            <div class="meta"><span>广播站</span><span>嘴快</span><span>线索提供者</span></div>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="清冷学霸的xy治疗系统柚子故事中的班主任形象" loading="lazy">
+          <div class="person-body">
+            <h3>郑老师</h3>
+            <span class="role">高频词条：规则执行者</span>
+            <p>班主任，教物理。他是系统规则里“不可公开”条款的来源，也是唯一在毕业照背面写下“别再忽略提示音”的人。</p>
+            <div class="meta"><span>班主任</span><span>物理</span><span>守规则</span></div>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="柚子果园的果农人物，故事中关于柚子来源的线索" loading="lazy">
+          <div class="person-body">
+            <h3>老周</h3>
+            <span class="role">高频词条：果源线</span>
+            <p>城郊柚子园的果农。多年前参与过系统初代测试，如今只在果子成熟时想起那段被量化的青春。</p>
+            <div class="meta"><span>城郊果园</span><span>初代测试</span><span>伏笔</span></div>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="清冷学霸的xy治疗系统柚子中的学生会长角色" loading="lazy">
+          <div class="person-body">
+            <h3>苏晚</h3>
+            <span class="role">高频词条：对照组</span>
+            <p>学生会长，成绩仅次于沈砚。她拒绝任何量化情绪的东西，主张“别让一颗柚子替你做决定”。</p>
+            <div class="meta"><span>学生会长</span><span>清醒</span><span>反量化</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">System Rules</span>
+        <h2>xy治疗系统柚子：八条不能违背的规则</h2>
+        <p>规则的严苛，恰恰是清冷学霸的xy治疗系统柚子最有张力的部分。系统从不撒谎，它只沉默。</p>
+      </div>
+      <div class="grid g-4">
+        <div class="card"><span class="tag">条款 01</span><h3>双向绑定</h3><p>必须两人同时在场才能激活完整界面，单人状态下只显示灰色占位符。</p></div>
+        <div class="card"><span class="tag">条款 02</span><h3>距离阈值</h3><p>五十米内柚子显字，五十米外接口变冷。超过两百米，记录自动封存。</p></div>
+        <div class="card"><span class="tag">条款 03</span><h3>不可说谎</h3><p>界面不评价好坏，但任何伪装都会被标注“已修正”，越掩饰越明显。</p></div>
+        <div class="card"><span class="tag">条款 04</span><h3>心率公开</h3><p>每次情绪波动超过阈值会生成一条记录，双方可看，仅限当日。</p></div>
+        <div class="card"><span class="tag">条款 05</span><h3>柚子保鲜</h3><p>果实代谢速度为七十二小时，未处理的记录会被压成一句概括语。</p></div>
+        <div class="card"><span class="tag">条款 06</span><h3>禁止代述</h3><p>系统不接受第三方转述。任何“她说的话”若未在场，将被判为无效。</p></div>
+        <div class="card"><span class="tag">条款 07</span><h3>不可公开</h3><p>界面内容不得录制、传播。一旦违规，双方记录同时清空。</p></div>
+        <div class="card"><span class="tag">条款 08</span><h3>退出代价</h3><p>任一方注销，另一方的历史记录永久冻结，无法导出、无法恢复。</p></div>
+      </div>
+      <div class="quote">
+        <p>“清冷学霸的厉害之处，不在于他背得下全部条款，而在于他记得住每一条后面的例外。”</p>
+        <cite>—— 许昭宁</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="plot" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Story Nodes</span>
+        <h2>剧情节点：从初次提示音到毕业那天的柚子</h2>
+        <p>按时间顺序梳理清冷学霸的xy治疗系统柚子主线，共十二条关键节点，可当作阅读路线图。</p>
+      </div>
+      <ol class="timeline">
+        <li class="tl-item"><span class="when">高二下学期 · 三月</span><h3>提示音响起</h3><p>沈砚在早读课上第一次看见青绿色界面，下意识关掉，界面又亮起，并附上一行字：忽略次数 1/3。</p></li>
+        <li class="tl-item"><span class="when">三月中旬</span><h3>转学生进门</h3><p>林柚拎着袋子走进教室，沈砚左上角的界面第一次从灰色变成亮色，昵称栏显示“柚子”。</p></li>
+        <li class="tl-item"><span class="when">四月初</span><h3>第一次越界</h3><p>两人在走廊擦肩，柚子表面浮出一行小字：对方心跳 113。沈砚沉默了三秒，这是整段记录里最长的一次停顿。</p></li>
+        <li class="tl-item"><span class="when">四月末</span><h3>广播站的意外</h3><p>许昭宁在调音台意外录到一段系统提示音，故事由私密转向半公开，第一条“不可公开”条款被触碰。</p></li>
+        <li class="tl-item"><span class="when">五月</span><h3>老周的果园</h3><p>两人骑车去了城郊柚子园，老周拿出泛黄的初代测试记录本，解释系统为何选择果实作为载体。</p></li>
+        <li class="tl-item"><span class="when">六月初</span><h3>苏晚的质疑</h3><p>学生会长公开提出“情绪不该被计量”，沈砚第一次在班会上发表超过三分钟的完整发言。</p></li>
+        <li class="tl-item"><span class="when">六月末</span><h3>记录封存</h3><p>一次暴雨停电后，两人的记录意外被清空七十二小时，沈砚第一次感到“没有数据”的失重。</p></li>
+        <li class="tl-item"><span class="when">七月</span><h3>第三次忽略</h3><p>系统最后一次提示情绪超阈值，忽略次数 3/3。那天沈砚没有点忽略，而是把提示音调成了静音。</p></li>
+        <li class="tl-item"><span class="when">九月 · 高三上</span><h3>柚子变酸</h3><p>果实进入代谢末期，苦味加重。林柚把它晒成干，做成一只小小的香囊送给沈砚。</p></li>
+        <li class="tl-item"><span class="when">十二月</span><h3>郑老师的物理课</h3><p>一节课讲“测量误差”，郑老师借题发挥，把系统条款里的“已修正”解释为一种善意的偏差。</p></li>
+        <li class="tl-item"><span class="when">次年五月</span><h3>最后一次心率</h3><p>高考前夜，界面只显示一行：心率 82，平稳。这是沈砚唯一一次看到“平稳”两个字而觉得不舒服。</p></li>
+        <li class="tl-item"><span class="when">毕业典礼</span><h3>柚子落地</h3><p>林柚把最后一颗青柚放在台阶上，系统界面自动解绑。沈砚捡起果子，第一次没有看界面。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="archive">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Entry Library</span>
+        <h2>词条库：检索清冷学霸的xy治疗系统柚子相关设定</h2>
+        <p>输入关键词即可实时过滤，例如“柚子”“心率”“条款”“果园”“广播”。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索词条</label>
+          <input id="searchInput" type="search" placeholder="搜索词条，如：柚子 / 条款 / 果园">
+        </div>
+        <span class="hint" id="searchHint">共 8 条词条</span>
+      </div>
+
+      <div class="chip-row" id="chipRow">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="人物">人物</button>
+        <button class="chip" data-cat="系统">系统</button>
+        <button class="chip" data-cat="场景">场景</button>
+      </div>
+
+      <div class="grid g-3" id="entryGrid">
+        <article class="card" data-cat="人物" data-keys="沈砚 清冷学霸 图书馆 年级第一"><span class="tag">人物</span><h3>沈砚 · 清冷学霸原型</h3><p>“清冷学霸”并非高冷人设，而是一种自我保护式的秩序感。他的桌面永远只有三样东西：习题册、钢笔、一颗被系统标记过的柚子。</p></article>
+        <article class="card" data-cat="人物" data-keys="林柚 转学生 直球 柚子"><span class="tag">人物</span><h3>林柚 · 柚子的持有者</h3><p>她把系统当成一份需要共同完成的作业。比起猜测，她更愿意直接问，于是清冷学霸的所有防线都在直白面前失效。</p></article>
+        <article class="card" data-cat="系统" data-keys="心率 阈值 记录 界面"><span class="tag">系统</span><h3>心率阈值机制</h3><p>阈值设定与个人基线挂钩，平时越稳定的人，波动被放大得越明显。这也是清冷学霸心率值常年偏高的原因。</p></article>
+        <article class="card" data-cat="系统" data-keys="条款 不可公开 封存 退出"><span class="tag">系统</span><h3>八条条款的例外</h3><p>条款写得冷硬，例外却总留有余地。所谓“不可公开”，保护的不是秘密，而是当事人开口的时机。</p></article>
+        <article class="card" data-cat="场景" data-keys="果园 城郊 老周 初代测试"><span class="tag">场景</span><h3>城郊柚子园</h3><p>故事中最开阔也最安静的场景。老周的初代测试本，解释了为什么系统偏爱果实而非屏幕作为载体。</p></article>
+        <article class="card" data-cat="场景" data-keys="图书馆 走廊 广播站 教室"><span class="tag">场景</span><h3>校园空间动线</h3><p>图书馆代表秩序，走廊代表偶遇，广播站代表公共曝光。三处空间的切换，构成清冷学霸情绪的外在节奏。</p></article>
+        <article class="card" data-cat="系统" data-keys="柚子保鲜 七十二小时 代谢 苦味"><span class="tag">系统</span><h3>七十二小时保鲜期</h3><p>记录不会永久保存，这一设定逼着两人在三天内做出回应。错过不是消失，而是被压缩成一句概括。</p></article>
+        <article class="card" data-cat="人物" data-keys="苏晚 学生会长 反量化 质疑"><span class="tag">人物</span><h3>苏晚 · 反量化派</h3><p>她代表着另一种答案：不测量，不存档，只相信当下。她的存在让整条主线不至于滑向简化的甜腻。</p></article>
+      </div>
+
+      <div class="no-result" id="noResult">没有找到匹配的词条，换个关键词试试，例如“柚子”或“条款”。</div>
+
+      <div class="act-bar">
+        <button class="act" id="likeBtn" aria-pressed="false">♡ 喜欢这个故事 <b id="likeCount">128</b></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏设定集</button>
+        <button class="act" id="copyBtn">⧉ 复制页面链接</button>
+        <button class="act" id="shareBtn">↗ 分享给同好</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见疑问</h2>
+        <p>关于清冷学霸的xy治疗系统柚子，读者最常问的几个问题。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“xy治疗系统”到底是什么性质的系统？<span class="plus">+</span></button>
+          <div class="faq-a"><p>它不是医疗设备，也不提供治疗方案。系统只做三件事：记录情绪波动、生成可读条目、在超阈值时给出提示。真正的“治疗”发生在两个当事人之间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么载体是一颗柚子？<span class="plus">+</span></button>
+          <div class="faq-a"><p>按设定，初代测试选择了会腐坏的实物作为载体，因为只有会消失的东西才逼人做决定。柚子有青皮、有苦香、有七十二小时的保鲜期，正好对应少年情绪的保质期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清冷学霸的性格会不会太单薄？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不会。清冷是他的外在呈现，内在是极强的秩序依赖。系统打破的正是他的秩序，所以他的抗拒、计算、最终松口，都有清晰的因果链。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">结局是开放式还是确定的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>结局停在一颗落地的青柚上。系统解绑，数字消失，但捡起果子的动作是确定的。留白不在关系上，而在两人之后如何相处。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">校园题材为什么需要严格的规则设定？<span class="plus">+</span></button>
+          <div class="faq-a"><p>规则越具体，人物越自由。当系统规定了距离、保鲜期和退出代价，两人的每一个选择都有了可衡量的重量，情绪不再是空泛的形容词。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>清冷学霸的xy治疗系统柚子</h4>
+        <p>一个关于量化情绪与少年心事的校园设定站。整理人物档案、系统条款、剧情节点与词条检索，帮助读者快速进入这个世界。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">设定概览</a></li>
+          <li><a href="#cast">角色档案</a></li>
+          <li><a href="#rules">系统规则</a></li>
+          <li><a href="#plot">剧情节点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关词条</h4>
+        <ul>
+          <li><a href="#archive">柚子保鲜期</a></li>
+          <li><a href="#archive">心率阈值</a></li>
+          <li><a href="#archive">城郊柚子园</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 清冷学霸的xy治疗系统柚子 · 设定资料站</span>
+      <span>内容为创作设定整理，仅用于阅读交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"清冷学霸的xy治疗系统柚子",
+  "url":"https://example.com/qingleng-xueba-xy-zhiyuan-youzi",
+  "description":"清冷学霸的xy治疗系统柚子设定资料站，含人物档案、系统规则、剧情节点与词条检索。",
+  "inLanguage":"zh-CN",
+  "about":{
+    "@type":"CreativeWork",
+    "name":"清冷学霸的xy治疗系统柚子",
+    "genre":"校园轻奇幻",
+    "author":{"@type":"Organization","name":"设定资料站编辑部"}
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索过滤 */
+  var input=document.getElementById('searchInput');
+  var hint=document.getElementById('searchHint');
+  var grid=document.getElementById('entryGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var noResult=document.getElementById('noResult');
+  var chips=document.getElementById('chipRow');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all')||(card.dataset.cat===currentCat);
+      var text=(card.textContent+' '+(card.dataset.keys||'')).toLowerCase();
+      var qOk=(!q)||text.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    hint.textContent='共 '+visible+' 条词条';
+    noResult.style.display=visible?'none':'block';
+  }
+  input.addEventListener('input',applyFilter);
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    currentCat=btn.dataset.cat;
+    applyFilter();
+  });
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.firstChild.nodeValue=liked?'♥ 已喜欢 ':'♡ 喜欢这个故事 ';
+    showToast(liked?'已喜欢这个故事':'已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏设定集':'☆ 收藏设定集';
+    showToast(saved?'已加入收藏':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var msg='清冷学霸的xy治疗系统柚子｜分享链接：'+location.href;
+    if(navigator.share){
+      navigator.share({title:'清冷学霸的xy治疗系统柚子',url:location.href}).catch(function(){});
+    }else{
+      showToast('已生成分享提示，可复制地址发给同好');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
